@@ -7,7 +7,7 @@
 <body style="font-family: Arial, sans-serif; background-color:#f9fafb; padding:20px;">
 
     <div style="max-width:600px; margin:auto; background:#ffffff; padding:20px; border-radius:8px;">
-        <h2 style="color:#2563eb;">🚗 New Car Added</h2>
+        <h2 style="color:#2563eb;">New Car Added</h2>
 
         <p><strong>Make:</strong> {{ $car->make }}</p>
         <p><strong>Model:</strong> {{ $car->model }}</p>

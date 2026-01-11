@@ -11,8 +11,8 @@ class CarEmailController extends Controller
     public function send(Car $car)
 {
     $emails = [
-        'johncarlomar160@gmail.com',
-        'carlogwapo160@gmail.com',
+        'marklloydaleria@gmail.com',
+        'marklloydaleria7@gmil.com',
     ];
 
     foreach ($emails as $email) {
@@ -20,7 +20,7 @@ class CarEmailController extends Controller
             ->send(new NewcarproductEmail($car));
     }
 
-    return back()->with('success', 'Emails sent successfully!');
+    return back()->with('success', 'Email/s sent successfully!');
 }
 
 
